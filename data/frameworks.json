@@ -1,0 +1,41 @@
+{
+  "version": "1.1.0",
+  "frameworks": [
+    {
+      "id": "ccm",
+      "name": "CSA Cloud Controls Matrix v4",
+      "version": "4.0",
+      "url": "https://cloudsecurityalliance.org/research/cloud-controls-matrix"
+    },
+    {
+      "id": "iso27001",
+      "name": "ISO/IEC 27001:2022 — Annex A",
+      "version": "2022",
+      "url": "https://www.iso.org/standard/27001"
+    },
+    {
+      "id": "soc2",
+      "name": "SOC 2 — AICPA Trust Services Criteria",
+      "version": "TSC 2017 (rev. 2022)",
+      "url": "https://www.aicpa-cima.com/resources/landing/system-and-organization-controls-soc-suite-of-services"
+    },
+    {
+      "id": "nist_csf",
+      "name": "NIST Cybersecurity Framework 2.0",
+      "version": "2.0",
+      "url": "https://www.nist.gov/cyberframework"
+    },
+    {
+      "id": "nist_800_53",
+      "name": "NIST SP 800-53 Rev. 5",
+      "version": "Rev. 5",
+      "url": "https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final"
+    },
+    {
+      "id": "sig",
+      "name": "Shared Assessments SIG",
+      "version": "2024/2025",
+      "url": "https://sharedassessments.org/sig/"
+    }
+  ]
+}

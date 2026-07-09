@@ -1,0 +1,27 @@
+Creative Commons Attribution 4.0 International (CC BY 4.0)
+
+This dataset is licensed under the Creative Commons Attribution 4.0
+International License. You are free to share and adapt the material for any
+purpose, even commercially, provided you give appropriate credit.
+
+Attribution: AccountMade — https://accountmade.com/tools/framework-crosswalk
+
+Full license text: https://creativecommons.org/licenses/by/4.0/legalcode
+
+--------------------------------------------------------------------------------
+Note on the underlying frameworks
+--------------------------------------------------------------------------------
+This dataset is an independent crosswalk. The referenced control frameworks are
+the property of their respective publishers and are governed by their own terms:
+
+- CSA Cloud Controls Matrix (CCM) v4 — Cloud Security Alliance
+- ISO/IEC 27001:2022 — ISO/IEC (the standard text is copyrighted; only control
+  identifiers and short titles are referenced here)
+- SOC 2 Trust Services Criteria — AICPA
+- NIST CSF 2.0 and NIST SP 800-53 Rev. 5 — NIST (U.S. Government, public domain)
+- Standardized Information Gathering (SIG) — Shared Assessments
+
+Control identifiers and short titles are referenced for interoperability. No
+framework's full normative text is reproduced. The CC BY 4.0 license applies to
+the crosswalk mappings and structure produced by AccountMade, not to the
+underlying frameworks.
